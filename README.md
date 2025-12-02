@@ -35,6 +35,21 @@ The goal is to uncover ordering patterns, revenue insights, and product performa
 
 ---
 
+## 📂 Dataset
+
+A `dataset` folder is included that contains raw CSV files used in this project.
+
+| File Name | Description |
+|----------|-------------|
+| `orders.csv` | Contains order-level customer data |
+| `pizza_sales.csv` | Individual pizza sales transactions |
+| `menu_items.csv` | Details of pizza names, category, size, and price |
+| `pizza_types.csv` | Extra metadata for pizza categories |
+
+> These files were used to run SQL queries and generate insights shown in the script files.
+
+---
+
 ## 📊 Key Insights (Short Summary)
 
 - Highest priced pizza identified
